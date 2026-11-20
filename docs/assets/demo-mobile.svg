@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="480" viewBox="0 0 860 480" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.5" stop-color="#0f3d3a"/>
+      <stop offset="1" stop-color="#14917c"/>
+    </linearGradient>
+    <style>
+      .ring  { animation: ring 1.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      .ring2 { animation: ring 1.6s ease-out .8s infinite; transform-box: fill-box; transform-origin: center; }
+      .float { animation: float 3s ease-in-out infinite; }
+      .s1 { animation: step 8s infinite; }
+      .s2 { animation: step 8s 2s infinite; opacity: .25; }
+      .s3 { animation: step 8s 4s infinite; opacity: .25; }
+      .s4 { animation: step 8s 6s infinite; opacity: .25; }
+      @keyframes ring  { 0% { transform: scale(.9); opacity: .9; } 100% { transform: scale(1.9); opacity: 0; } }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      @keyframes step  { 0%,24% { opacity: 1; } 25%,100% { opacity: .25; } }
+    </style>
+  </defs>
+
+  <rect width="860" height="480" rx="22" fill="url(#bg2)"/>
+
+  <!-- phone -->
+  <g class="float">
+    <rect x="80" y="36" width="210" height="390" rx="30" fill="#0b141a" stroke="#5eead4" stroke-width="2"/>
+    <rect x="93" y="58" width="184" height="346" rx="18" fill="#0f2229"/>
+    <rect x="160" y="44" width="50" height="6" rx="3" fill="#1f3b44"/>
+    <text x="108" y="84" fill="#5eead4" font-size="13" font-weight="700">SafeTrail</text>
+    <rect x="200" y="72" width="64" height="18" rx="9" fill="#14532d"/>
+    <text x="210" y="85" fill="#86efac" font-size="11">● Safe</text>
+    <rect x="105" y="100" width="160" height="110" rx="10" fill="#123236"/>
+    <circle cx="150" cy="150" r="22" fill="#f59e0b" fill-opacity=".2" stroke="#f59e0b" stroke-dasharray="4 3"/>
+    <circle cx="200" cy="165" r="5" fill="#38bdf8"/>
+    <text x="230" y="130" font-size="12">🚓</text><text x="120" y="198" font-size="12">🏥</text>
+    <text x="108" y="232" fill="#9fb8bf" font-size="11">Nearest police · 1.2 km</text>
+    <text x="108" y="250" fill="#9fb8bf" font-size="11">Nearest hospital · 0.9 km</text>
+    <circle class="ring"  cx="185" cy="322" r="44" fill="none" stroke="#ef4444" stroke-width="3"/>
+    <circle class="ring2" cx="185" cy="322" r="44" fill="none" stroke="#ef4444" stroke-width="3"/>
+    <circle cx="185" cy="322" r="44" fill="#dc2626"/>
+    <text x="163" y="330" fill="#fff" font-size="22" font-weight="800">SOS</text>
+    <text x="137" y="390" fill="#fca5a5" font-size="10">Hold to send emergency alert</text>
+  </g>
+
+  <!-- steps -->
+  <text x="340" y="80" fill="#fff" font-size="24" font-weight="800">Tourist Mobile App (Android APK)</text>
+  <text x="340" y="104" fill="#a7f3d0" font-size="13">Watch side-by-side with the Police Dashboard part of Demo 1</text>
+
+  <g font-size="15" fill="#fff">
+    <g class="s1"><rect x="340" y="128" width="470" height="52" rx="12" fill="#0b141a" fill-opacity=".55"/>
+      <text x="358" y="160">🔑  Gmail + 6-digit OTP login → consent screen</text></g>
+    <g class="s2"><rect x="340" y="190" width="470" height="52" rx="12" fill="#0b141a" fill-opacity=".55"/>
+      <text x="358" y="222">📡  Live GPS sharing · safe / caution / restricted zones</text></g>
+    <g class="s3"><rect x="340" y="252" width="470" height="52" rx="12" fill="#0b141a" fill-opacity=".55"/>
+      <text x="358" y="284">🚨  Hold-to-confirm SOS → server-confirmed alert</text></g>
+    <g class="s4"><rect x="340" y="314" width="470" height="52" rx="12" fill="#0b141a" fill-opacity=".55"/>
+      <text x="358" y="346">🟢  Track status: Acknowledged → Responding → Resolved</text></g>
+  </g>
+
+  <rect x="340" y="384" width="470" height="56" rx="12" fill="#0b141a" fill-opacity=".85"/>
+  <circle cx="374" cy="412" r="18" fill="#ef4444"/>
+  <polygon points="368,402 368,422 385,412" fill="#fff"/>
+  <text x="404" y="408" fill="#fff" font-size="16" font-weight="700">Demo 2 · Mobile app simulator (APK)</text>
+  <text x="404" y="428" fill="#7dd3c0" font-size="12">Click to watch on Google Drive</text>
+</svg>

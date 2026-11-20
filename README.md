@@ -26,9 +26,63 @@
 
 <br/>
 
-**[✨ Features](#-features) · [🗺️ Maps](#%EF%B8%8F-google-maps--gis) · [📊 Datasets](#-real-open-datasets) · [🧠 AI](#-ai--analytics) · [🔐 Logins](#-login-details) · [💻 Run](#-quick-start-windows) · [🚀 Deploy](#-free-deployment) · [🧪 Tests](#-testing--results)**
+**[🎬 Demo](#-live-demo-videos) · [✨ Features](#-features) · [🗺️ Maps](#%EF%B8%8F-google-maps--gis) · [📊 Datasets](#-real-open-datasets) · [🧠 AI](#-ai--analytics) · [🔐 Logins](#-login-details) · [💻 Run](#-quick-start-windows) · [🚀 Deploy](#-free-deployment) · [🧪 Tests](#-testing--results)**
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766a,100:14917c&height=3" width="100%"/>
+
+## 🎬 Live Demo Videos
+
+<div align="center">
+
+[![Watch the full demo folder](https://img.shields.io/badge/▶_Watch_full_demo-Google_Drive-EA4335?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1BRW4IsuWIoAyjhzHgDr_Xfg30PZzxCUK)
+![Real recording](https://img.shields.io/badge/recorded-real_time_demo-14917c?style=for-the-badge)
+![Roles](https://img.shields.io/badge/roles-Admin_·_Police_·_Tourist-1f6feb?style=for-the-badge)
+
+</div>
+
+> 🎥 **How to watch (recommended order)**
+> 1. Open **Demo 1** and watch the **Admin Dashboard** part first — the first **~6 min 22 s**.
+> 2. Then open **Demo 2** in a second window and play it **side by side** with the rest of Demo 1 (the **Police Dashboard**). You will see the tourist press SOS on the phone and the alert appear live for the police at the same moment.
+
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://drive.google.com/file/d/1WnKSGfFo4ZttVUcbPTtA5BYMysIKBBsk/view">
+<img src="docs/assets/demo-dashboard.svg" alt="Demo 1 – Admin and Police dashboard" width="100%"/>
+</a>
+<br/><b>▶ Demo 1 · Admin + Police Dashboard</b><br/>
+<sub>Next.js command centre · live map · SOS handling</sub>
+</td>
+<td width="50%" align="center">
+<a href="https://drive.google.com/file/d/19ssFWLVvOnMr1Pbsqixue2Q-JCw1ETfC/view">
+<img src="docs/assets/demo-mobile.svg" alt="Demo 2 – Tourist mobile app" width="100%"/>
+</a>
+<br/><b>▶ Demo 2 · Tourist Mobile App (APK)</b><br/>
+<sub>Android simulator · GPS · geofence · SOS</sub>
+</td>
+</tr>
+</table>
+
+### 🧭 What you will see in the demo
+
+| ⏱️ Part | 👀 On screen | 🧩 What it proves |
+|---|---|---|
+| **1 · Admin login** | Staff email + password, role-based console | Secure login, 4 roles, audit log |
+| **2 · Overview & live map** | KPI cards, Google Map with tourists, zones, police stations, hospitals | Real-time monitoring on real open data (7,604 facilities) |
+| **3 · Tourists & access** | Add a tourist's Gmail, view / edit / delete tourists, location history | Only approved tourists can sign in · full CRUD |
+| **4 · Safety zones** | Draw circles & polygons, import / export GeoJSON & KML | GIS geofencing engine |
+| **5 · Intelligence & analytics** | District risk, crime trends, weather alerts, hotspots, response times | Explainable AI advisories (no fake data) |
+| **6 · Tourist app** *(Demo 2)* | OTP login → consent → live GPS → zone warnings → nearby help | Consent-first, phone-only tracking (no IoT) |
+| **7 · SOS end-to-end** *(side by side)* | Tourist holds SOS → police see live alert → accept → route → resolve | Server-confirmed SOS, WebSocket alerts, full timeline |
+| **8 · Resolved** | Tourist app shows 🟢 *Resolved* | Closed loop between tourist, admin and police |
+
+### ⚙️ How it works
+
+<p align="center">
+<img src="docs/assets/how-it-works.svg" alt="How SafeTrail works – 5 steps" width="100%"/>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766a,100:14917c&height=3" width="100%"/>
 
